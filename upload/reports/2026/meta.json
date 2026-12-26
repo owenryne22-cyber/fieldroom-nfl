@@ -1,0 +1,15 @@
+{
+  "season": 2026,
+  "updated": "2026-12-25T18:36:49+00:00",
+  "sample": 5000,
+  "split": 9,
+  "weights": [
+    45,
+    25,
+    20,
+    10
+  ],
+  "skipped": [],
+  "unmatched_players": 1979,
+  "elapsed": 236.98370688799997
+}

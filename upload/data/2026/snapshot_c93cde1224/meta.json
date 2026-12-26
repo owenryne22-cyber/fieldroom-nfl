@@ -1,0 +1,67 @@
+{
+  "season": 2026,
+  "updated": "2026-12-25T18:36:49+00:00",
+  "feeds": {
+    "depth": {
+      "rows": 957472,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.parquet",
+      "source_time": "2026-12-25T18:30:40.935555+00:00",
+      "latest_week": null
+    },
+    "roster": {
+      "rows": 3107,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.parquet",
+      "source_time": "2026-12-25T18:30:40.791561+00:00",
+      "latest_week": 16
+    },
+    "weekly": {
+      "rows": 15576,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.parquet",
+      "source_time": "2026-12-25T18:30:52.671024+00:00",
+      "latest_week": 16
+    },
+    "ids": {
+      "rows": 26514,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.parquet",
+      "source_time": "2026-12-25T18:30:40.839559+00:00",
+      "latest_week": null
+    },
+    "injuries": {
+      "rows": 5204,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet",
+      "source_time": "2026-12-25T18:30:40.699565+00:00",
+      "latest_week": 16
+    },
+    "passing": {
+      "rows": 531,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_pass_2026.parquet",
+      "source_time": "2026-12-25T18:30:52.672894+00:00",
+      "latest_week": 15
+    },
+    "snaps": {
+      "rows": 21010,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.parquet",
+      "source_time": "2026-12-25T18:30:40.675566+00:00",
+      "latest_week": 16
+    },
+    "tackling": {
+      "rows": 6337,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_def_2026.parquet",
+      "source_time": "2026-12-25T18:30:40.711565+00:00",
+      "latest_week": 15
+    },
+    "pbp": {
+      "rows": 39177,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.parquet",
+      "source_time": "2026-12-25T18:30:41.163544+00:00",
+      "latest_week": 16
+    },
+    "schedule": {
+      "rows": 272,
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+      "source_time": "2026-12-25T18:30:39.111637+00:00",
+      "latest_week": 18
+    }
+  },
+  "completed": 225
+}
